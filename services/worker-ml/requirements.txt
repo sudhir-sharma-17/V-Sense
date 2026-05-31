@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-multipart
+google-generativeai>=0.8.0
+opencv-python-headless
+yt-dlp
+pillow
+numpy
+google-genai
+fastapi
+uvicorn
+python-multipart
+opencv-python-headless
+yt-dlp
+pillow
+numpy
